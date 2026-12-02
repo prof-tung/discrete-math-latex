@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.19)  19 NOV 2026 13:55
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.19)  2 DEC 2026 14:31
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -540,24 +540,24 @@ File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 ) (slide.aux)
 \openout1 = `slide.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 29.
-LaTeX Font Info:    ... okay on input line 29.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 29.
-LaTeX Font Info:    ... okay on input line 29.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 29.
-LaTeX Font Info:    ... okay on input line 29.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 29.
-LaTeX Font Info:    ... okay on input line 29.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 29.
-LaTeX Font Info:    ... okay on input line 29.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 29.
-LaTeX Font Info:    ... okay on input line 29.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 29.
-LaTeX Font Info:    ... okay on input line 29.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 29.
-LaTeX Font Info:    ... okay on input line 29.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 29.
-LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -612,60 +612,60 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 48
  (C:\Users\tunglamnguyen\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-Package hyperref Info: Link coloring OFF on input line 29.
+Package hyperref Info: Link coloring OFF on input line 30.
  (slide.out) (slide.out)
 \@outlinefile=\write5
 \openout5 = `slide.out'.
 
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 29.
+(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 30.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 29.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 30.
 \symnumbers=\mathgroup6
 \sympureletters=\mathgroup7
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
-(Font)                  OT1/cmss/m/n --> OT1/cmr/m/n on input line 29.
-LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 29.
+(Font)                  OT1/cmss/m/n --> OT1/cmr/m/n on input line 30.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 30.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 29.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 30.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 29.
-LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 29.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 30.
+LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 30.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> OT1/cmss/m/n on input line 29.
+(Font)                  OT1/cmss/m/n --> OT1/cmss/m/n on input line 30.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> OT1/cmss/m/n on input line 29.
-LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 29.
+(Font)                  OT1/cmss/bx/n --> OT1/cmss/m/n on input line 30.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 30.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> OT1/cmss/m/it on input line 29.
+(Font)                  OT1/cmr/m/it --> OT1/cmss/m/it on input line 30.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> OT1/cmss/m/it on input line 29.
-LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 29.
+(Font)                  OT1/cmr/bx/it --> OT1/cmss/m/it on input line 30.
+LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 30.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 29.
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 30.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 29.
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 30.
 LaTeX Font Info:    Overwriting symbol font `numbers' in version `bold'
-(Font)                  OT1/cmss/m/n --> OT1/cmss/b/n on input line 29.
+(Font)                  OT1/cmss/m/n --> OT1/cmss/b/n on input line 30.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
-(Font)                  OT1/cmss/m/it --> OT1/cmss/b/it on input line 29.
+(Font)                  OT1/cmss/m/it --> OT1/cmss/b/it on input line 30.
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `bold'
-(Font)                  OT1/cmss/b/n --> OT1/cmr/b/n on input line 29.
+(Font)                  OT1/cmss/b/n --> OT1/cmr/b/n on input line 30.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/cmss/b/n --> OT1/cmss/b/n on input line 29.
+(Font)                  OT1/cmss/b/n --> OT1/cmss/b/n on input line 30.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/m/n --> OT1/cmss/b/n on input line 29.
+(Font)                  OT1/cmss/m/n --> OT1/cmss/b/n on input line 30.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmss/m/it --> OT1/cmss/b/it on input line 29.
+(Font)                  OT1/cmss/m/it --> OT1/cmss/b/it on input line 30.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> OT1/cmtt/b/n on input line 29.
-LaTeX Font Info:    Redeclaring symbol font `pureletters' on input line 29.
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/b/n on input line 30.
+LaTeX Font Info:    Redeclaring symbol font `pureletters' on input line 30.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `normal'
-(Font)                  OT1/cmss/m/it --> OT1/mathkerncmss/m/sl on input line 29.
+(Font)                  OT1/cmss/m/it --> OT1/mathkerncmss/m/sl on input line 30.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
-(Font)                  OT1/cmss/b/it --> OT1/mathkerncmss/m/sl on input line 29.
+(Font)                  OT1/cmss/b/it --> OT1/mathkerncmss/m/sl on input line 30.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
-(Font)                  OT1/mathkerncmss/m/sl --> OT1/mathkerncmss/bx/sl on input line 29.
+(Font)                  OT1/mathkerncmss/m/sl --> OT1/mathkerncmss/bx/sl on input line 30.
  (C:\Users\tunglamnguyen\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-basic-dictionary-English.dict
 Dictionary: translator-basic-dictionary, Language: English 
 ) (C:\Users\tunglamnguyen\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-bibliography-dictionary-English.dict
@@ -683,54 +683,229 @@ Dictionary: translator-theorem-dictionary, Language: English
 {C:/Users/tunglamnguyen/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] (slide.toc) [2
 
 ]
-LaTeX Font Info:    Trying to load font information for U+msa on input line 61.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 69.
  (C:\Users\tunglamnguyen\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 61.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 69.
  (C:\Users\tunglamnguyen\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for OT1+mathkerncmss on input line 61.
+LaTeX Font Info:    Trying to load font information for OT1+mathkerncmss on input line 69.
  (C:\Users\tunglamnguyen\AppData\Local\Programs\MiKTeX\tex/latex/sansmathaccent\ot1mathkerncmss.fd
 File: ot1mathkerncmss.fd 2020/01/31 Fontinst v1.933 font definitions for OT1/mathkerncmss.
 ) [3
 
-]
+] [4
 
-pdfTeX warning: pdflatex (file ./images/01.computer.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<images/01.computer.pdf, id=138, 186.6975pt x 30.1125pt>
-File: images/01.computer.pdf Graphic file (type pdf)
-<use images/01.computer.pdf>
-Package pdftex.def Info: images/01.computer.pdf  used on input line 81.
-(pdftex.def)             Requested size: 204.86192pt x 33.04388pt.
-[4
+] [5
 
- <./images/01.computer.pdf>] [5
+] [6
 
-]
-<images/02.domino.png, id=216, 141.52875pt x 141.52875pt>
-File: images/02.domino.png Graphic file (type png)
-<use images/02.domino.png>
-Package pdftex.def Info: images/02.domino.png  used on input line 122.
-(pdftex.def)             Requested size: 85.35826pt x 85.3606pt.
- [6
+] [7
 
- <./images/02.domino.png>]
-
-pdfTeX warning: pdflatex (file ./images/03.sliding_puzzle.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<images/03.sliding_puzzle.pdf, id=252, 432.65637pt x 179.7114pt>
-File: images/03.sliding_puzzle.pdf Graphic file (type pdf)
-<use images/03.sliding_puzzle.pdf>
-Package pdftex.def Info: images/03.sliding_puzzle.pdf  used on input line 138.
-(pdftex.def)             Requested size: 204.86192pt x 85.09505pt.
-[7
-
- <./images/03.sliding_puzzle.pdf>] [8
+] [8
 
 ] [9
 
 ] [10
+
+] [11
+
+] [12
+
+] [13
+
+] [14
+
+] [15
+
+] [16
+
+]
+
+pdfTeX warning: pdflatex (file ./images/01.computer.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<images/01.computer.pdf, id=576, 186.6975pt x 30.1125pt>
+File: images/01.computer.pdf Graphic file (type pdf)
+<use images/01.computer.pdf>
+Package pdftex.def Info: images/01.computer.pdf  used on input line 115.
+(pdftex.def)             Requested size: 204.86192pt x 33.04388pt.
+[17
+
+ <./images/01.computer.pdf>]
+File: images/01.computer.pdf Graphic file (type pdf)
+<use images/01.computer.pdf>
+Package pdftex.def Info: images/01.computer.pdf  used on input line 115.
+(pdftex.def)             Requested size: 204.86192pt x 33.04388pt.
+ [18
+
+]
+File: images/01.computer.pdf Graphic file (type pdf)
+<use images/01.computer.pdf>
+Package pdftex.def Info: images/01.computer.pdf  used on input line 115.
+(pdftex.def)             Requested size: 204.86192pt x 33.04388pt.
+ [19
+
+]
+File: images/01.computer.pdf Graphic file (type pdf)
+<use images/01.computer.pdf>
+Package pdftex.def Info: images/01.computer.pdf  used on input line 115.
+(pdftex.def)             Requested size: 204.86192pt x 33.04388pt.
+ [20
+
+]
+File: images/01.computer.pdf Graphic file (type pdf)
+<use images/01.computer.pdf>
+Package pdftex.def Info: images/01.computer.pdf  used on input line 115.
+(pdftex.def)             Requested size: 204.86192pt x 33.04388pt.
+ [21
+
+]
+File: images/01.computer.pdf Graphic file (type pdf)
+<use images/01.computer.pdf>
+Package pdftex.def Info: images/01.computer.pdf  used on input line 115.
+(pdftex.def)             Requested size: 204.86192pt x 33.04388pt.
+ [22
+
+] [23
+
+] [24
+
+] [25
+
+] [26
+
+] [27
+
+] [28
+
+] [29
+
+] [30
+
+] [31
+
+] [32
+
+] [33
+
+] [34
+
+]
+<images/02.domino.png, id=1182, 141.52875pt x 141.52875pt>
+File: images/02.domino.png Graphic file (type png)
+<use images/02.domino.png>
+Package pdftex.def Info: images/02.domino.png  used on input line 155.
+(pdftex.def)             Requested size: 85.35826pt x 85.3606pt.
+ [35
+
+ <./images/02.domino.png>]
+File: images/02.domino.png Graphic file (type png)
+<use images/02.domino.png>
+Package pdftex.def Info: images/02.domino.png  used on input line 155.
+(pdftex.def)             Requested size: 85.35826pt x 85.3606pt.
+ [36
+
+]
+File: images/02.domino.png Graphic file (type png)
+<use images/02.domino.png>
+Package pdftex.def Info: images/02.domino.png  used on input line 155.
+(pdftex.def)             Requested size: 85.35826pt x 85.3606pt.
+ [37
+
+]
+File: images/02.domino.png Graphic file (type png)
+<use images/02.domino.png>
+Package pdftex.def Info: images/02.domino.png  used on input line 155.
+(pdftex.def)             Requested size: 85.35826pt x 85.3606pt.
+ [38
+
+]
+
+pdfTeX warning: pdflatex (file ./images/03.sliding_puzzle.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<images/03.sliding_puzzle.pdf, id=1319, 432.65637pt x 179.7114pt>
+File: images/03.sliding_puzzle.pdf Graphic file (type pdf)
+<use images/03.sliding_puzzle.pdf>
+Package pdftex.def Info: images/03.sliding_puzzle.pdf  used on input line 173.
+(pdftex.def)             Requested size: 204.86192pt x 85.09505pt.
+[39
+
+ <./images/03.sliding_puzzle.pdf>]
+File: images/03.sliding_puzzle.pdf Graphic file (type pdf)
+<use images/03.sliding_puzzle.pdf>
+Package pdftex.def Info: images/03.sliding_puzzle.pdf  used on input line 173.
+(pdftex.def)             Requested size: 204.86192pt x 85.09505pt.
+ [40
+
+]
+File: images/03.sliding_puzzle.pdf Graphic file (type pdf)
+<use images/03.sliding_puzzle.pdf>
+Package pdftex.def Info: images/03.sliding_puzzle.pdf  used on input line 173.
+(pdftex.def)             Requested size: 204.86192pt x 85.09505pt.
+ [41
+
+]
+
+pdfTeX warning: pdflatex (file ./images/04.user_network.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<images/04.user_network.pdf, id=1423, 302.0886pt x 68.1747pt>
+File: images/04.user_network.pdf Graphic file (type pdf)
+<use images/04.user_network.pdf>
+Package pdftex.def Info: images/04.user_network.pdf  used on input line 191.
+(pdftex.def)             Requested size: 204.86192pt x 46.23334pt.
+[42
+
+ <./images/04.user_network.pdf>]
+File: images/04.user_network.pdf Graphic file (type pdf)
+<use images/04.user_network.pdf>
+Package pdftex.def Info: images/04.user_network.pdf  used on input line 191.
+(pdftex.def)             Requested size: 204.86192pt x 46.23334pt.
+ [43
+
+]
+File: images/04.user_network.pdf Graphic file (type pdf)
+<use images/04.user_network.pdf>
+Package pdftex.def Info: images/04.user_network.pdf  used on input line 191.
+(pdftex.def)             Requested size: 204.86192pt x 46.23334pt.
+ [44
+
+] [45
+
+] [46
+
+] [47
+
+] [48
+
+]
+
+pdfTeX warning: pdflatex (file ./images/05.map.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<images/05.map.pdf, id=1662, 70.3428pt x 30.1125pt>
+File: images/05.map.pdf Graphic file (type pdf)
+<use images/05.map.pdf>
+Package pdftex.def Info: images/05.map.pdf  used on input line 233.
+(pdftex.def)             Requested size: 102.43095pt x 43.85266pt.
+[49
+
+ <./images/05.map.pdf>]
+File: images/05.map.pdf Graphic file (type pdf)
+<use images/05.map.pdf>
+Package pdftex.def Info: images/05.map.pdf  used on input line 233.
+(pdftex.def)             Requested size: 102.43095pt x 43.85266pt.
+ [50
+
+]
+File: images/05.map.pdf Graphic file (type pdf)
+<use images/05.map.pdf>
+Package pdftex.def Info: images/05.map.pdf  used on input line 233.
+(pdftex.def)             Requested size: 102.43095pt x 43.85266pt.
+ [51
+
+]
+File: images/05.map.pdf Graphic file (type pdf)
+<use images/05.map.pdf>
+Package pdftex.def Info: images/05.map.pdf  used on input line 233.
+(pdftex.def)             Requested size: 102.43095pt x 43.85266pt.
+ [52
 
 ]
 \tf@nav=\write6
@@ -748,20 +923,20 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `slide.out' has not changed.
-(rerunfilecheck)             Checksum: 3D689959CC714EE37EEFC87199A141EB;728.
+(rerunfilecheck)             Checksum: A5769FC4D4D05DBE73C12A32F566C948;732.
  ) 
 Here is how much of TeX's memory you used:
- 21969 strings out of 467871
- 435420 string characters out of 5414503
- 806975 words of memory out of 5000000
- 50366 multiletter control sequences out of 15000+600000
+ 22085 strings out of 467871
+ 437228 string characters out of 5414503
+ 808103 words of memory out of 5000000
+ 50398 multiletter control sequences out of 15000+600000
  635964 words of font info for 69 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 128i,16n,123p,446b,626s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/tunglamnguyen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss10.pfb><C:/Users/tunglamnguyen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss8.pfb><C:/Users/tunglamnguyen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssbx10.pfb><C:/Users/tunglamnguyen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssi10.pfb><C:/Users/tunglamnguyen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on slide.pdf (10 pages, 354204 bytes).
+ 128i,16n,123p,488b,642s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/tunglamnguyen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/tunglamnguyen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss10.pfb><C:/Users/tunglamnguyen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss8.pfb><C:/Users/tunglamnguyen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssbx10.pfb><C:/Users/tunglamnguyen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssi10.pfb><C:/Users/tunglamnguyen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssi8.pfb><C:/Users/tunglamnguyen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/tunglamnguyen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on slide.pdf (52 pages, 738406 bytes).
 PDF statistics:
- 418 PDF objects out of 1000 (max. 8388607)
- 28 named destinations out of 1000 (max. 500000)
- 114 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1859 PDF objects out of 2073 (max. 8388607)
+ 112 named destinations out of 1000 (max. 500000)
+ 124 words of extra memory for PDF output out of 10000 (max. 10000000)
 

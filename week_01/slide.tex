@@ -1,5 +1,6 @@
 % Inbuilt themes in beamer
 \documentclass[aspectratio=169]{beamer}
+\setbeamertemplate{footline}[frame number]
 
 % Theme choice:
 \usetheme[height=0.7cm, width=3cm]{Berkeley}
@@ -46,64 +47,96 @@
 % Frames
 \section{Background}
 \begin{frame}{Background}
+    \pause
     \begin{block}{Mathematics}
         Basic algebra
     \end{block}
+    \pause
     \begin{block}{Tools}
         \begin{itemize}
             \item Basic calculator
             \item Your brain
         \end{itemize}
     \end{block}
+    \pause
     \begin{alertblock}{Definition}
         Discrete structures are objects made of \underline{countable} elements.
     \end{alertblock}
+    \pause
+    \begin{block}{Supplemental}
+        Countable means knowing the exact location of every item when you organize them.
+    \end{block}
+\end{frame}
+
+\begin{frame}
+    \begin{exampleblock}{Question: Countable or uncountable?}
+        \begin{itemize}
+            \pause
+            \item The set of all status of an LED light: $\{on, off\}$
+            \pause
+            \item The set of all integers: $\mathbb{Z} = \{..., -3, -2, -1, 0, 1, 2, 3, ...\}$
+            \pause
+            \item The set of all real numbers: $\mathbb{R} = \{x | x \in \mathbb{R}\}$
+            \pause
+            \item The set of all rational numbers: $\mathbb{Q} = \{x | x = \frac{p}{q}, p, q \in \mathbb{Z}, q \neq 0\}$
+            \pause
+            \item The set of all pixel of a digital image
+            \pause
+            \item The set of all colors in a rainbow
+            \pause
+            \item The set of all possible passwords
+            \pause
+            \item The set of all parking spaces in a parking lot
+        \end{itemize}
+    \end{exampleblock}
 \end{frame}
 
 \section{Topics}
 \subsection{Logic}
 \begin{frame}{Logic}
+    \pause
     \begin{exampleblock}{Question}
         What language that machines understand?
     \end{exampleblock}
-
+    \pause
     \begin{figure}[h]
         \centering
         \includegraphics[width=0.6\textwidth]{images/01.computer.pdf}
     \end{figure}
-    
+    \pause
     \begin{exampleblock}{Question}
         \begin{itemize}
+            \pause
             \item Since sugary soda is unhealthy, should we go with zero-sugar?
-            \item Since great restaurants are always packed, should we just pick a crowded spot?
+            \pause
+            \item Since great restaurants are always crowded, should we just pick a crowded one?
         \end{itemize}
     \end{exampleblock}
 \end{frame}
 
 \begin{frame}{Logic}
+    \pause
     \begin{exampleblock}{Question}
-        If I forgot to bring my umbrella, then I'll get wet walking under the rain. Can we prove it? How many ways can we prove it?
+        If you leave ice cream out on the counter in a warm room, then it will melt. Can we prove it? How many ways can we prove it?
     \end{exampleblock}
-
-    \begin{exampleblock}{Question}
-        For some certain conditions, 2 = 1. Is it true?
-        \\
-        \
-        \\
-        $a = b$ $\Rightarrow$ $a^2 = ab$ $\Rightarrow$ $a^2 - b^2 = ab - b^2$ $\Rightarrow$ $(a-b)(a+b) = b(a-b)$ $\Rightarrow$ $a+b = b$ $\Rightarrow$ $b+b = b$ $\Rightarrow$ $2b = b$ $\Rightarrow$ $2 = 1$
+    \pause
+    \begin{exampleblock}{Question: For some certain conditions, 2 = 1. Is it true?}
+        \pause
+        $a = b$ \pause $\Rightarrow$ $a^2 = ab$ \pause $\Rightarrow$ $a^2 - b^2 = ab - b^2$ \pause $\Rightarrow$ $(a-b)(a+b) = b(a-b)$ \pause $\Rightarrow$ $a+b = b$ \pause $\Rightarrow$ $b+b = b$ \pause $\Rightarrow$ $2b = b$ \pause $\Rightarrow$ $2 = 1$
     \end{exampleblock}
-
+    \pause
     \begin{alertblock}{Definition}
-        Logic is a two-state system: 0/1, True/False, On/Off, Yes/No, ...
+        Logic can be seen as a two-state system: 0/1, True/False, On/Off, Yes/No, High/Low, ...
     \end{alertblock}
 \end{frame}
 
 \subsection{Algorithms}
 \begin{frame}{Induction}
+    \pause
     \begin{exampleblock}{Question}
         Imagine you have to prove that a statement is true for all natural numbers. Would you prove it one by one? Can you think of a more efficient way?
     \end{exampleblock}
-    
+    \pause
     \begin{columns}[c]
         \begin{column}{0.7\textwidth}
             \begin{block}{Domino Effect}
@@ -115,13 +148,14 @@
             \includegraphics[width=\linewidth]{images/02.domino}
         \end{column}
     \end{columns}
-
+    \pause
     \begin{alertblock}{Definition}
         Induction is a proof method that simulates the domino effect.
     \end{alertblock}
 \end{frame}
 
 \begin{frame}{Recursion}
+    \pause
     \begin{exampleblock}{Question}
         Imagine you have to solve this complicated puzzle. What is your first step?
     \end{exampleblock}
@@ -131,6 +165,7 @@
         \includegraphics[width=0.6\textwidth]{images/03.sliding_puzzle}
     \end{figure}
 
+    \pause
     \begin{alertblock}{Definition}
         Recursion is a self-referential method that solves a problem by breaking it down into smaller subproblems.
     \end{alertblock}
@@ -139,14 +174,17 @@
 
 \subsection{Relations}
 \begin{frame}{Relations}
-    \begin{exampleblock}{Question}
-        In the same network, do different devices have the unique IP address?
-    \end{exampleblock}
-
+    \pause
     \begin{exampleblock}{Question}
         Secure transportation of information is a critical issue. How can we ensure that the information is not tampered with during transmission?
     \end{exampleblock}
 
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.6\textwidth]{images/04.user_network}
+    \end{figure}
+
+    \pause
     \begin{alertblock}{Definition}
         A relation is a set of ordered pairs. From a relation, we can use it to apply into real-world applications.
     \end{alertblock}
@@ -154,14 +192,17 @@
 
 \subsection{Counting and Probability}
 \begin{frame}{Counting and Probability}
+    \pause
     \begin{exampleblock}{Question}
         We go to a ice cream shop and there are 4 flavors: vanilla, chocolate, strawberry and mint. How many different ways can we choose 2 scoops of ice cream?
     \end{exampleblock}
 
+    \pause
     \begin{exampleblock}{Question}
-        In a gambling game, can we actually win the game? How can we calculate the probability of winning?
+        Have you ever noticed the order of items in a grocery store? How do they decide which items to put in the front and which items to put in the back?
     \end{exampleblock}
 
+    \pause
     \begin{alertblock}{Definition}
         Counting and probability are fundamental concepts in discrete mathematics that help us analyze outcomes.
     \end{alertblock}
@@ -169,14 +210,22 @@
 
 \subsection{Graphs}
 \begin{frame}{Graphs}
+    \pause
     \begin{exampleblock}{Question}
         How can Navigation apps find the shortest path from one location to another?
     \end{exampleblock}
 
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.3\textwidth]{images/05.map}
+    \end{figure}
+
+    \pause
     \begin{exampleblock}{Question}
         How social media can recommend a likely friend to you?
     \end{exampleblock}
 
+    \pause
     \begin{alertblock}{Definition}
         Graphs are structures that represent relationships between objects.
     \end{alertblock}
